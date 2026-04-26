@@ -20,14 +20,6 @@ A medical student community website for Sunamganj Medical College Batch '06 — 
 
 [View Live Site](https://www.shushrusha06.org/home)
 
-## 📦 How to Use
-
-1. Clone the repo:
-```bash
-   git clone https://github.com/nafifayez0-create/Shusrusha.git
-```
-2. Open `index.html` in your browser
-
 ## 👤 Author
 
 **Md Fayez**  
