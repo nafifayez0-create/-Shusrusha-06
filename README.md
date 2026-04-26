@@ -18,7 +18,7 @@ A medical student community website for Sunamganj Medical College Batch '06 — 
 
 ## 🚀 Live Demo
 
-[View Live Site](https://nafifayez0-create.github.io/Shusrusha)
+[View Live Site](https://www.shushrusha06.org/home)
 
 ## 📦 How to Use
 
